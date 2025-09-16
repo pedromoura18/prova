@@ -63,19 +63,14 @@ const styles = StyleSheet.create({
     color: "#000",
   },
   deletaButton: {
-    width: 30,
-    height: 30,
+    width: 40,
+    height: 40,
     marginLeft: 8,
     padding: 8,
-    justifyContent:"center",
     backgroundColor: "#E23C44",
     borderRadius: 6,
   },
-  deletaIcon: {
-    color: "#fff",
-    width: 24,
-    height:24,
-  },
+
   emptyText: {
     color: "#fff",
     textAlign: "center",
