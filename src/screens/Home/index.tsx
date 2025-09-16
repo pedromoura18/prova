@@ -1,7 +1,7 @@
 import React, { useState } from "react";
-import { View, Text, TextInput, TouchableOpacity, FlatList, Alert } from "react-native";
+import { View, Text, TextInput, TouchableOpacity, FlatList, Alert, Image } from "react-native";
 import styles from "./styles";
-import { Image } from "react-native";
+import Product from "../../components/Product"; 
 
 type Task = {
   id: string;
@@ -48,8 +48,10 @@ export default function Home() {
           onChangeText={setNewTask}
         />
         <TouchableOpacity style={styles.button} onPress={handleAddTask}>
-          <Image source={require("../../../assets/add.png")}
-          style={styles.buttonIcone}/>
+          <Image
+            source={require("../../../assets/add.png")}
+            style={styles.buttonIcone}
+          />
         </TouchableOpacity>
       </View>
 
@@ -59,16 +61,10 @@ export default function Home() {
         data={tasks}
         keyExtractor={(item) => item.id}
         renderItem={({ item }) => (
-          <View style={styles.taskItem}>
-            <Text style={styles.taskText}>{item.name}</Text>
-            <TouchableOpacity
-              style={styles.deletaButton}
-              onPress={() => handleRemoveTask(item.id, item.name)}
-            >
-              <Image source={require("../../../assets/delete.png")}
-               style={styles.deletaButton}/>
-            </TouchableOpacity>
-          </View>
+          <Product
+            data={item}
+            onRemove={() => handleRemoveTask(item.id, item.name)}
+          />
         )}
         ListEmptyComponent={() => (
           <Text style={styles.emptyText}>

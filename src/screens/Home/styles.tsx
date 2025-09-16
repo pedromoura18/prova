@@ -7,16 +7,14 @@ const styles = StyleSheet.create({
     padding: 24,
   },
   titulo: {
-    fontSize: 22,
+    fontSize: 24,
     fontWeight: "bold",
     color: "#fff",
-    textAlign: "center",
-    marginTop: 20,
+    marginTop: 45,
   },
   subtitulo: {
-    fontSize: 14,
+    fontSize: 16,
     color: "#fff",
-    textAlign: "center",
     marginBottom: 20,
   },
   form: {
@@ -65,14 +63,18 @@ const styles = StyleSheet.create({
     color: "#000",
   },
   deletaButton: {
+    width: 30,
+    height: 30,
     marginLeft: 8,
     padding: 8,
-    backgroundColor: "red",
+    justifyContent:"center",
+    backgroundColor: "#E23C44",
     borderRadius: 6,
   },
-  deleteButtonText: {
+  deletaIcon: {
     color: "#fff",
-    fontSize: 14,
+    width: 24,
+    height:24,
   },
   emptyText: {
     color: "#fff",
